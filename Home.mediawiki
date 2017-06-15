@@ -1,0 +1,31 @@
+Knowledge System Summary
+ #Principles of computer composition→→→→→→→→→→→→→→→<<<<<《Computer organization and design》
+   从前到后 讲述了所有硬件的堆叠如何组成一个个体 比如 从屏幕到键盘，从CPU-(Central Processing Unit)到硬盘、内存，这些东西如何合体之后运行人类所需要的功能 同时对PC运行的方式进行深层次的解答 细化到单独的硬件与编程语言相配合进行最大化效率的运算
+
+ #Operating System→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→<<<<<《computer systems a programmers perspective》
+ 从程序员的角度去理解计算机系统 简单的说 程序的执行不过是在IDE（Integrated Development Environment 集成开发环境）点击一下运行 可在看不到的地方 PC要进行数据的转换 然后存储 去驱动各个硬件来运算、执行 而怎么来运算、执行 这就是此书之所讲
+
+ #Computer Network→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→<<<<<《TCP/IP详解》
+  理解PC在各种环境下如何与世界通信
+
+ #Data Structure→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→<<<<<《Data structure and algorithm analysis in C》
+   简单的说 就是数据的表达方式讲解 并且讲解怎么用最佳的数据结构方式表达来达到最快的运行结果的解决方法
+
+ #Information Security
+   web安全→→→→《白帽子将web安全》
+   嵌入式安全→→《揭秘家用路由器的0day漏洞挖掘技术》
+
+ <→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<→<
+
+
+TREE
+  基础技能→→HTTP抓包与调试
+  精通熟练Linux →→→Shell→→→Manage
+  服务器架设
+  Python→→→→完成各种自动化脚本-----面向对象开发
+  熟练使用Kali Linux里的工具进行渗透测试-工程-攻击-破解
+  熟练使用Python进行渗透测试-工程-攻击-破解
+  熟练使用VIM进行代码的编辑
+  Shadowsocks-通往新世界的大陆→→Free Internet 
+  熟练利用正则表达式进行字符串的操作
+  Git分布式版本控制系统 代码若更新，一旦出现问题，可以回溯到上一个版本的代码 对于我而言，还可以学英语 做个人的资料总结 把学到的知识整理下来 蛮有成就感的
